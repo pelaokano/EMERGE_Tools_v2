@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+#*.py[cod]
+#*.pyo
+#*.pyd
+#.Python
+
+# Virtual environments
+env/
+venv/
+.env/
+.venv/
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Generated outputs
+*.db
+*.log
+
+# Excel outputs (keep only examples)
+results_*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
