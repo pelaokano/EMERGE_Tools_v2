@@ -1,0 +1,10 @@
+EMERGE Tools v2
+Copyright 2026 Fundacion CIRCE Centro de Investigacion de Recursos y Consumos Energeticos
+
+This product includes the Hosting Capacity and Optimal Storage Placement tools
+developed within the EMERGE project, funded by the European Union under
+Horizon Europe, Grant Agreement No. 101118278.
+
+The pf_adapter power-flow library is CIRCE background distributed as a compiled
+binary. It is not covered by the Apache License 2.0 above; all rights are
+reserved by Fundacion CIRCE.
